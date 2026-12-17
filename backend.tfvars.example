@@ -1,0 +1,4 @@
+# Copy to backend.tfvars and fill in your values
+bucket = "your-state-bucket"
+key    = "tf-elastic-beanstalk/terraform.tfstate"
+region = "us-east-2"
